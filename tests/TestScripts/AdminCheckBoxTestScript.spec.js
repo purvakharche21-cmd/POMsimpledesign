@@ -2,6 +2,7 @@ const { test, expect } = require('@playwright/test');
 const { LoginAction } = require('../PageActions/LoginPageAction.js');
 const { AdminPageCheckBoxAction } = require('../PageActions/AdminPageCheckBoxAction.js');
 
+
 const loginUrl = 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login';
 
 
@@ -20,4 +21,5 @@ test('Delete the selected Admin user', async ({ page }) => {
   await admin.clickDelete();
   await admin.confirmDelete();
   await admin.verifyDeleteSuccess();
+  
 });

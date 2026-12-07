@@ -1,5 +1,6 @@
 const { BaseClass } = require('../BaseLibrary/BaseClass.js');
 
+
 class AdminPageCheckBoxObject extends BaseClass {
   constructor(page, expect) {
     super(page, expect);

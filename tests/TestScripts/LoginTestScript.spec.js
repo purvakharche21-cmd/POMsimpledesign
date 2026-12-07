@@ -25,6 +25,7 @@ test.describe('Login Tests', () => {
       throw error;
     }
     finally{
+      await page.waitForTimeout(2000);
       await loginActionRef.closebrowser();
       console.log("closed sucessfully")
     }
