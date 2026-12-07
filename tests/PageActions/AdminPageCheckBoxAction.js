@@ -1,4 +1,4 @@
-const { AdminPageCheckBoxObject } = require('../PageObject/AdminPageCheckBoxObject.spec.js');
+const { AdminPageCheckBoxObject } = require('../PageObject/AdminPageCheckBoxObject.js');
 
 class AdminPageCheckBoxAction extends AdminPageCheckBoxObject {
   constructor(page, expect) {

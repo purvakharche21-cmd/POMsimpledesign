@@ -1,5 +1,5 @@
 
-import { BaseClass } from '../BaseLibrary/BaseClass.spec';
+import { BaseClass } from '../BaseLibrary/BaseClass.js';
 
 export class LoginPage extends BaseClass{
     /**

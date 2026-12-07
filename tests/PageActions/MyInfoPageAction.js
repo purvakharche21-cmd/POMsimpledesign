@@ -1,5 +1,5 @@
 
-import { MyInfoPage } from "../PageObject/MyInfoPageObject.spec.js";
+import { MyInfoPage } from "../PageObject/MyInfoPageObject.js";
 
 export class MyInfoAction extends MyInfoPage {
 

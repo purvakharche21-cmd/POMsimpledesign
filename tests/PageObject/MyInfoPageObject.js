@@ -1,4 +1,4 @@
-import {BaseClass} from '../baselibrary/BaseClass.spec.js';
+import {BaseClass} from '../baselibrary/BaseClass.js';
 
 export class MyInfoPage extends BaseClass {
   /**

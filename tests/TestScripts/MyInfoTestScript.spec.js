@@ -1,8 +1,8 @@
 
 import { test, expect } from "@playwright/test";
 
-import { LoginAction } from "../PageActions/LoginPageAction.spec.js";
-import { MyInfoAction } from "../PageActions/MyInfoPageAction.spec.js";
+import { LoginAction } from "../PageActions/LoginPageAction.js";
+import { MyInfoAction } from "../PageActions/MyInfoPageAction.js";
 
 test.describe('My Info Tests', () => {
 
@@ -17,7 +17,7 @@ test.describe('My Info Tests', () => {
                 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
             );
 
-            await loginActionRef.enterusername('admin');
+            await loginActionRef.enterusername('Admin');
             await loginActionRef.enterpassword('admin123');
             await loginActionRef.clickonloginbutton();
 

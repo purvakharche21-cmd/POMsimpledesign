@@ -1,4 +1,4 @@
-import { LoginPage } from '../PageObject/LoginPageObject.spec';
+import { LoginPage } from '../PageObject/LoginPageObject.js';
 
 export class LoginAction extends LoginPage{
 

@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
-const { LoginAction } = require('../PageActions/LoginPageAction.spec.js');
-const { AdminPageCheckBoxAction } = require('../PageActions/AdminPageCheckBoxAction.spec.js');
+const { LoginAction } = require('../PageActions/LoginPageAction.js');
+const { AdminPageCheckBoxAction } = require('../PageActions/AdminPageCheckBoxAction.js');
 
 const loginUrl = 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login';
 
