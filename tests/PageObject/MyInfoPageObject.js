@@ -1,6 +1,6 @@
-const { BaseClass } = require('../BaseLibrary/BaseClass');
+const { BaseClass } = require('../BaseLibrary/BaseClass.js');
 
-export class MyInfoPage extends BaseClass {
+class MyInfoPage extends BaseClass {
   /**
    * @param {import('@playwright/test').Page} page
    * @param {import('@playwright/test').Expect} expect
@@ -23,6 +23,6 @@ export class MyInfoPage extends BaseClass {
 
 }
 
-// module.exports = { LoginPage };
+module.exports = { MyInfoPage };
 
 

@@ -19,7 +19,7 @@ class AdminPageCheckBoxAction extends AdminPageCheckBoxObject {
 
   async selectCheckbox() {
     await this.Checkbox.click();
-  }
+}
 
   async clickDelete() {
     await this.deleteButton.click();
