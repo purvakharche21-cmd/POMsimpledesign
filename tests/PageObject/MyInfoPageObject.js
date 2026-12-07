@@ -1,4 +1,4 @@
-import {BaseClass} from '../baselibrary/BaseClass.js';
+const { BaseClass } = require('../BaseLibrary/BaseClass');
 
 export class MyInfoPage extends BaseClass {
   /**

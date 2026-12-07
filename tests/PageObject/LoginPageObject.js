@@ -1,5 +1,4 @@
-
-import { BaseClass } from '../BaseLibrary/BaseClass.js';
+const { BaseClass } = require('../BaseLibrary/BaseClass');
 
 export class LoginPage extends BaseClass{
     /**

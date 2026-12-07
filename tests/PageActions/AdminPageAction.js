@@ -1,4 +1,4 @@
-import { AdminPage } from "../PageObject/AdminPageObject";
+import { AdminPage } from "../PageObject/AdminPageObject.js";
 
 export class AdminPageAction extends AdminPage {
 
